@@ -9,6 +9,8 @@ link to paper
 
 ## Getting started
 
+To run pipeline in interactive mode user should use our web page
+
 
 ## Advanced usage
 
@@ -32,5 +34,5 @@ git clone https://github.com/mitoclub/nemu-pipeline.git
 
 2. Build or download singularity container
 
-    - Download [Link to pipeline image]() (~2Gb)
-    - 
+    - Download pipeline image using [link]() (~2Gb)
+    - or Build it by youself

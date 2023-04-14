@@ -24,6 +24,8 @@ Also you can write us (MAIL TODO) and get get your own accout.???
 
 ![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/common_run.png)
 
+<!-- ![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/.png) -->
+
 
 ## Advanced usage
 

@@ -9,7 +9,20 @@ link to paper
 
 ## Getting started
 
-To run pipeline in interactive mode user should use our web page
+To run pipeline in interactive mode user should use our [web page](https://biopipelines.kantiana.ru/dolphinnext/)
+
+1. In the login form you can use default login data (login: test, password: dolphin).<br>
+Also you can write us (MAIL TODO) and get get your own accout.???
+
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/login.png)
+
+2. 
+
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/first_page.png)
+
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/nemu_interface.png)
+
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/common_run.png)
 
 
 ## Advanced usage

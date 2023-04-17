@@ -46,4 +46,4 @@ Also you can write us (MAIL TODO) and get get your own accout.???
 
 ![run_settings](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/7.output.png)
 
-If you want run many sequences you can check [Advanced_Usage](./Advanced_Usage.md) section in this wiki.
+If you want run many sequences you can check [Advanced_Usage](https://github.com/mitoclub/nemu-pipeline/wiki/Advanced_Usage) section in this wiki.

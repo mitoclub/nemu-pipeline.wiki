@@ -1,49 +1,30 @@
-## What is NeMu-pipeline?
+# What is NeMu-pipeline?
 
+The NeMu-pipeline is developed using Nextflow and consists of multiple sequential steps that execute various programs and custom scripts written in bash, python, perl, and R programming languages. The pipeline's main purpose is to extract mutation spectrum and estimate its neutrality by simulating the evolutionary process.
 
-intro 
-about nextflow & dolphinnext
+The pipeline can be executed in various modes. It can take as input either a single protein sequence, that will be used in homologous nucleotide sequences search by tblastn (only available for mitochondrial genes), or a fasta file containing nucleotide sequences of homologous protein coding genes. Regardless of the input, the pipeline will align the nucleotide sequences, build a tree, and reconstruct ancestral states. Next, the pipeline will collect distinct single base substitutions from the tree, aggregate them, and calculate the mutation spectrum. Finally, there is an optional step in the pipeline that performs a neutral evolution simulation using the reconstructed tree and a 12-component synonymous spectrum. This step estimates the neutrality of the reconstructed spectrum.
 
+TODO add link to the paper
 
-link to paper
+## Web interface
 
-## Getting started
+To run the pipeline in interactive mode, users should utilize our [web page](https://nemu-pipeline.streamlit.app/). The interface can be accessed through the following link:
 
-### Run pipeline
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/interface.png)
 
-To run pipeline in interactive mode user should use our [web page](https://biopipelines.kantiana.ru/dolphinnext/)
+## Results page
 
-1. In the login form you can use default login data (login: test, password: dolphin).<br>
-Also you can write us (MAIL TODO) and get get your own accout.???
+Once the pipeline execution is complete, the user can open the results page, which provides the option to download the results within 2 days. Additionally, if the user has specified an email address, they will receive a notification with the output archive file attached.
 
-![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/1.login.png)
+Output files located in different directories inside output.zip: log files in the **logs** directory, tables with mutations and spectra in the **tables** directory etc.
 
-2. Next, select pipeline. **Nemu-pipeline** searches homologous sequences to input protein sequence in the custom databases using tblastn and then reconstruct mutational spectrum based on extracted nucleotide sequences. **Nemu-core** reconstruct mutational spectrum based on input nucleotide multiFASTA file. In point of fact **Nemu-pipeline** inherits all **Nemu-core** processes.
+![Login](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/output.png)
 
-![first_page](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/2.first_page.png)
+## Example output mutation spectra barplots
 
-3. You can run pipeline clicking on green button **Run**
+<img src="https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/ms12syn.png" width="300"/>
 
-![nemu_interface](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/3.nemu_interface.png)
+<img src="https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/ms192syn.png" width="600"/>
 
-4. After that, choose or create project and enter run name and save it.
-
-![enter_run_name](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/4.enter_run_name.png)
-
-5. In the run settings page need to (1) select run envinment *minerva*, (2) fill required input arguments, (3) fill optional input argument and (4) press **Run** button. Don't change default run environment paramenters (image Path and RunOptions).
-
-![run_settings](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/5.run_settings.png)
-
-6. When you select sequence file, you must click **Add File** button, click **Upload Files**, click **Add Files**, after selecting files on your local machine click **Start Upload** and wait until **Select Files** button appears. Then  select *Collection Type* as "Single/List", **Add All Files** and enter **Collection Name** of your file and after finally click **Save  Files**. See our 5 minut video guide if you have some difficulties.
-
-### Explore output
-
-1. Processes execution timeline shows how many resourses processes utilised
-
-![run_settings](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/6.timeline.png)
-
-2. Output files located in different sections (Published directories (1)): log files in the **Logs** directory, tables in the **Tables** directory etc. Every file could be downloaded using special button (2). Output directories contain many files including intermediate ones.
-
-![run_settings](https://github.com/mitoclub/nemu-pipeline/raw/master/figures/wiki/7.output.png)
-
-If you want run many sequences you can check [Advanced_Usage](https://github.com/mitoclub/nemu-pipeline/wiki/Advanced_Usage) section in this wiki.
+<br><br>
+If you want run NeMu-pipeline on many query sequences you can check [Advanced Usage](https://github.com/mitoclub/nemu-pipeline/wiki/Advanced_Usage) section in this wiki.

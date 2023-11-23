@@ -1,6 +1,4 @@
-# Advanced usage
-
-To run pipeline on custom big sequences files or many genes, user may run NeMu-pipeline on own server.
+To run pipeline on custom large sequences file or many genes files, user may run NeMu-pipeline on own server.
 
 ## Dependencies
 
@@ -19,13 +17,14 @@ To run pipeline on custom big sequences files or many genes, user may run NeMu-p
     - Download singularity container using [link](https://biopipelines.kantiana.ru/nemu_resources/image_pipeline_latest.sif)
     - or build it by youself using [definition file](https://github.com/mitoclub/nemu-pipeline/tree/master/singularity)
 
-3. Modify config file according to your computer resources
+3. Modify config file according to your computer environment
     - set executor ('local' for local execution, 'slurm' for execution with Workload Manager Slurm) **process.executor**
     - set path to singularity container **process.container**
     - set options for container run (**--bind** option for path binding inside container) **singularity.runOptions**
     - set number ot used cpu threads **executor.$local.cpus** (for nextflow) and **params.njobs** (for pipeline)
     - set all **Basic Parameters**
     - optionally set **Advanced Parameters**
+
 4. Execute in console
 
     ```bash
